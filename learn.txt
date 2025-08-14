@@ -1,0 +1,8 @@
+//rest api = json
+get /users - list all users
+get /users/1 get user1
+get /users/2 
+
+/post /users - create user
+patch /user/1 edit the user id 1
+delete /users/1 -delete the user with id 1
